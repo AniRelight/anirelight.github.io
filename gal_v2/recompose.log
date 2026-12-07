@@ -1,0 +1,54 @@
+ANIM_CLIP_DONE c_armas__disgust_happy (2560, 1018) relit 8
+ANIM_CLIP_DONE c_armas__shout_laugh (2560, 1018) relit 8
+av.error.ExternalError: [Errno 542398533] Generic error in an external library: 'avcodec_open2(libx264)'
+av.error.ExternalError: [Errno 542398533] Generic error in an external library: 'avcodec_open2(libx264)'
+ANIM_CLIP_DONE c_dilraba__c_watson (2560, 1018) relit 8
+ANIM_CLIP_DONE c_dilraba__disgust_happy (2560, 1018) relit 8
+ANIM_CLIP_DONE c_dilraba__surprise_fear (2560, 1018) relit 8
+ANIM_CLIP_DONE c_dilraba__tongue_out (2560, 1018) relit 8
+ANIM_CLIP_DONE c_elordi__disgust_happy (2560, 1018) relit 8
+ANIM_CLIP_DONE c_elordi__shout_laugh (2560, 1018) relit 8
+ANIM_CLIP_DONE c_elordi__tongue_out (2560, 1018) relit 8
+ANIM_CLIP_DONE c_eunwoo__c_jisoo (2560, 1018) relit 8
+ANIM_CLIP_DONE c_eunwoo__disgust_happy (2560, 1018) relit 8
+ANIM_CLIP_DONE c_eunwoo__shout_laugh (2560, 1018) relit 8
+av.error.ExternalError: [Errno 542398533] Generic error in an external library: 'avcodec_open2(libx264)'
+ANIM_CLIP_DONE c_jisoo__surprise_fear (2560, 1018) relit 8
+ANIM_CLIP_DONE c_jisoo__tongue_out (2560, 1018) relit 8
+ANIM_CLIP_DONE c_karina__disgust_happy (2560, 1018) relit 8
+ANIM_CLIP_DONE c_karina__shout_laugh (2560, 1018) relit 8
+ANIM_CLIP_DONE c_karina__surprise_fear (2560, 1018) relit 8
+ANIM_CLIP_DONE c_ortega__disgust_happy (2560, 1018) relit 8
+ANIM_CLIP_DONE c_ortega__surprise_fear (2560, 1018) relit 8
+ANIM_CLIP_DONE c_ortega__tongue_out (2560, 1018) relit 8
+ANIM_CLIP_DONE c_rodrigo__disgust_happy (2560, 1018) relit 8
+ANIM_CLIP_DONE c_rodrigo__shout_laugh (2560, 1018) relit 8
+ANIM_CLIP_DONE c_rodrigo__tongue_out (2560, 1018) relit 8
+ANIM_CLIP_DONE c_sink__shout_laugh (2560, 1018) relit 8
+ANIM_CLIP_DONE c_sink__tongue_out (2560, 1018) relit 8
+ANIM_CLIP_DONE c_sohee2__disgust_happy (2560, 1018) relit 8
+ANIM_CLIP_DONE c_sohee2__surprise_fear (2560, 1018) relit 8
+ANIM_CLIP_DONE c_sohee__c_rodrigo (2560, 1018) relit 8
+ANIM_CLIP_DONE c_sohee__shout_laugh (2560, 1018) relit 8
+ANIM_CLIP_DONE c_sohee__surprise_fear (2560, 1018) relit 8
+ANIM_CLIP_DONE c_watson__disgust_happy (2560, 1018) relit 8
+ANIM_CLIP_DONE c_watson__tongue_out (2560, 1018) relit 8
+ANIM_CLIP_DONE c_wonyoung__shout_laugh (2560, 1018) relit 8
+ANIM_CLIP_DONE c_wonyoung__tongue_out (2560, 1018) relit 8
+ANIM_CLIP_DONE lc64__w01 (2560, 1018) relit 8
+ANIM_CLIP_DONE n01__disgust_happy (2560, 1018) relit 8
+ANIM_CLIP_DONE n01__surprise_fear (2560, 1018) relit 8
+ANIM_CLIP_DONE n01__tongue_out (2560, 1018) relit 8
+ANIM_CLIP_DONE n02__disgust_happy (2560, 1018) relit 8
+ANIM_CLIP_DONE n02__shout_laugh (2560, 1018) relit 8
+ANIM_CLIP_DONE n02__surprise_fear (2560, 1018) relit 8
+ANIM_CLIP_DONE n10__disgust_happy (2560, 1018) relit 8
+ANIM_CLIP_DONE n10__shout_laugh (2560, 1018) relit 8
+ANIM_CLIP_DONE n10__surprise_fear (2560, 1018) relit 8
+ANIM_CLIP_DONE n10__tongue_out (2560, 1018) relit 8
+ANIM_CLIP_DONE n11__shout_laugh (2560, 1018) relit 8
+ANIM_CLIP_DONE n11__surprise_fear (2560, 1018) relit 8
+ANIM_CLIP_DONE r03__disgust_happy (2560, 1018) relit 8
+ANIM_CLIP_DONE r03__surprise_fear (2560, 1018) relit 8
+ANIM_CLIP_DONE t14__disgust_happy (2560, 1018) relit 8
+RECOMPOSE_END 15:01
